@@ -1,0 +1,140 @@
+body{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1e1e1e, #0c0c0c);
+  color: white;
+}
+
+main{
+  width: 900px;
+  text-align: center;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(30,30,30,0.7);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+main h2{
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+main h3{
+  margin: 25px 0 15px;
+  font-size: 22px;
+  opacity: 0.85;
+}
+.coins{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.coins div{
+  margin-bottom: 5px;
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #1f1f1f, #141414);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 18px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #f1f1f1;
+  transition: 
+    transform 0.35s cubic-bezier(.4,0,.2,1),
+    box-shadow 0.35s,
+    background 0.35s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.coins div:hover{
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+  background: linear-gradient(145deg, #262626, #1a1a1a);
+}
+
+.coins div:active{
+  transform: scale(0.95);
+}
+.selectedCoins{
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.04);
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.selectedCoins div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #1a1a1a, #111);
+  border: 1px solid rgba(255,255,255,0.12);
+  font-weight: bold;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+  animation: pop 0.4s ease;
+}
+@keyframes pop{
+  from{
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to{
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+button{
+  margin: 15px;
+  font-size: 18px;
+  padding: 10px 22px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #1c1c1c, #121212);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: white;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+button:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+}
+
+button:active{
+  transform: scale(0.95);
+}
+#message{
+  font-size: 22px;
+  margin-top: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.success{
+  animation: vrai 1s ease;
+}
+@keyframes vari {
+  from{
+    transform: scale(1);
+  }
+  to{
+    box-shadow: 0 0 10px green;
+    transform: scale(1.0.5);
+  }
+}
